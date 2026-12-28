@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.29.7",
-  "notes": "座位布局修复：1) 默认布局改为双排 2+2（80 人 = 20 排 80 座），不再默认三排；2) 新增「单排 1+1 / 双排 2+2 / 三排 3+3」一键切换按钮，点一下立刻按该布局重新打补丁；3) 手动选择不再被自动加宽（单排 1+1 @ 80 人 = 40 排 80 座），选什么就是什么；4) 联机时座位布局由房主决定并同步全房，客户端 remap 范围改为固定 96 座，客人用不同布局也能正常显示房主座位。",
+  "version": "2026.12.29.8",
+  "notes": "座位与界面更新：1) 座位数严格等于乘客数：50 人双排 = 12 排满 2+2 + 最后 1 排 2 座 = 50 座；80 人三排 = 14 排 80 座（尾排 2 座），不再有空座；2) 界面重做为分类页签：① 联机补丁 ② 座位布局 ③ 单机存档 ④ 邀请链接 ⑤ 更新与关于，日志固定在底部，单排/双排/三排一键按钮不再被截断；3) 新增「单机存档」页：可一键备份/恢复游戏保存的数据（设置/按键/引导进度等），备份列表可管理。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12281849,
-    "sha256": "74994403a8502f42b42d2b5068000c36215d9e7db5f27517e4a943120eff90ca",
+    "size": 12294270,
+    "sha256": "9ec8f345c449c729c4cb40c36c4b2c1d75a62c63c65113cf1e908d021f0b182c",
     "urls": [
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.7/TrashJetPatchTool.exe",
-      "https://4275.com/2am3tv",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.7/TrashJetPatchTool.exe"
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.8/TrashJetPatchTool.exe",
+      "https://4275.com/sotbbs",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.8/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/2am3tv"
+    "page": "https://4275.com/sotbbs"
   }
 }
