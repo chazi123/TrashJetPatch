@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.29.14",
-  "notes": "1) 修复：v13 把 DLSS5 区块放在 ⑥ 性能与帧率 页底部，页面高度不够被裁掉（看不到）→ 现在独立成「⑦ DLSS5 画质」页签，打开工具就能看到。2) 其余同 v13：DLSS5 最高画质默认关闭；点「开启 DLSS5 最高画质」弹窗「是否要开启 DLSS5 最高画质？」（是/否），点「是」才开启、点「否」保持关闭；「关闭 DLSS5（还原游戏目录）」一键还原；开启/关闭前请先完全退出游戏。3) 需要 NVIDIA RTX 20/30/40/50 显卡（GTX/AMD/Intel 用不了）；本游戏无原生 DLSS，走 Feeder 在 DLAA 全分辨率运行：画质提升，帧率不涨。4) 首次开启自动下载启动器+运行时+ReShade（约 230MB），被墙的 GitHub raw 资源自动走镜像补齐，并自动放置 launcher 钉了哈希的 310.8.SF-v2 通用运行时（RTX 20/30/40/50 适用）。进游戏按 Home 开 ReShade 覆盖层，F6 切换神经渲染 pass。",
+  "version": "2026.12.29.15",
+  "notes": "1) 修复在线更新后弹出「Failed to remove temporary directory: ..._MEIxxxx」Warning：旧进程拉起新 exe 时清掉了 PyInstaller 的 _PYI_* / TCL_LIBRARY 环境变量，新进程用自己的临时目录，旧目录正常删除。2) 修复下载卡在「正在连接下载源…」：每个下载源 15 秒超时，失败自动换下一个源，进度窗会显示「尝试下载源 x/y」「下载源 x/y 失败，换下一个源…」；更新清单下载源顺序改为 4275 网盘优先 → gh-proxy → GitHub。3) DLSS5：自动补装 DLSS 超分辨率运行时 nvngx_dlss.dll（Feeder 在无原生 DLSS 的游戏里需要它，否则 dlss5-feed.log 停在 SuperSampling.Available=0 / DLSS is not available，没效果；「关闭 DLSS5」会一起移除）。4) ⑦ DLSS5 画质 页新增说明：首次进游戏 ReShade 会在左上角显示「编译中（剩余 N 个效果）」，DLSS5_Feed.fx 首次编译约 3 分钟、游戏像卡住属正常，只编译一次，之后走缓存；并写了进游戏后怎么看有没有生效（dlss5-feed.log 的 feature ready … DLAA / frame N delivered）。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12329758,
-    "sha256": "e9f4e9cabdfac4cd7692b8556fa4afd1ee181d9ad9413ff254eb2fa2be9f1326",
+    "size": 12333435,
+    "sha256": "7cdab17b17ea4dc094c1dd381e10adebb40fa05079b9f6eb4b1addfb487238aa",
     "urls": [
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.14/TrashJetPatchTool.exe",
-      "https://4275.com/fsvaj1",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.14/TrashJetPatchTool.exe"
+      "https://4275.com/kddc44",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.15/TrashJetPatchTool.exe",
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.15/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/fsvaj1"
+    "page": "https://4275.com/kddc44"
   }
 }
