@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.29.12",
-  "notes": "1) 机身血量 300：原版机身 100 点血，现在所有机身伤害 x1/3（birds/坠机/水上迫降/火灾/破洞 等 20 处伤害全走同一函数），等效 300 血；HUD 仍按百分比显示（满血=300）。① 联机补丁页新增「机身血量 300」勾选框（默认勾选）。2) 热更新进度条：点「立即更新」后弹出带进度条的下载窗口，实时显示百分比和已下载/总 MB；⑤ 更新与关于 页也常驻进度条；下载失败关闭进度窗并提示打开网盘下载页。",
+  "version": "2026.12.29.13",
+  "notes": "1) 新增「DLSS5 最高画质」开关（⑥ 性能与帧率 页底部，默认关闭）：点「开启 DLSS5 最高画质」弹窗问「是否要开启 DLSS5 最高画质？」，点「是」才开启、点「否」保持关闭；开启/关闭前请先完全退出游戏。2) 原理：通过开源 RenoDXLauncher 把 DLSS5 神经渲染链路（ReShade + 神经 addon + nvngx_dlssnr 运行时 + DLSS5 Feeder）装进游戏目录；需要 NVIDIA RTX 20/30/40/50 显卡（GTX/AMD/Intel 用不了）；本游戏无原生 DLSS，走 Feeder 在 DLAA 全分辨率运行——画质提升，帧率不涨。3) 首次开启自动下载启动器+运行时+ReShade（约 230MB），被墙的 GitHub raw 资源自动走镜像补齐，并自动放置 launcher 自己钉了哈希的 310.8.SF-v2 通用运行时（RTX 20/30/40/50 适用，本机 RTX 3060 已实测安装/还原全链路通过）。4) 新增「关闭 DLSS5（还原游戏目录）」。5) 进游戏后按 Home 打开 ReShade 覆盖层查看状态，按 F6 切换神经渲染 pass；建议在游戏里关掉 MSAA/SSAA。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12308264,
-    "sha256": "cf5e617422af6c0eac1b0c73ce4b3a9b726c8dd31a00da128e710d0f6d03d82f",
+    "size": 12329873,
+    "sha256": "d287f1fc111b7930c76de31789ea7eea0da2c8b14aa2d4f596f681bf8893f63c",
     "urls": [
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.12/TrashJetPatchTool.exe",
-      "https://4275.com/zlroyl",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.12/TrashJetPatchTool.exe"
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.13/TrashJetPatchTool.exe",
+      "https://4275.com/q5lkjf",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.13/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/zlroyl"
+    "page": "https://4275.com/q5lkjf"
   }
 }
