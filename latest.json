@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.29.5",
+  "version": "2026.12.29.6",
   "notes": "热更新联网版：1) 内置 GitHub 更新源，启动自动检查更新，也可点「检查更新」手动升级；2) GitHub 下载失败会自动切换到 4275 网盘备用源；3) 更新按钮旁和更新弹窗加了小字提醒：GitHub 下载失败请切换到网盘资源；4) 其余功能与上一版一致。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12281482,
-    "sha256": "73760365943b0e763ab207d18739443c4fedae89ebb12b9018bc8d3aab984319",
+    "size": 12283772,
+    "sha256": "a87bf6be5763ca1ca781a5e61bf786043b8d5fddf231c3ee9806e02a5c2cd5cf",
     "urls": [
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.5/TrashJetPatchTool.exe",
-      "https://4275.com/gq53ig",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.5/TrashJetPatchTool.exe"
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.6/TrashJetPatchTool.exe",
+      "https://4275.com/2u2mot",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.6/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/gq53ig"
+    "page": "https://4275.com/2u2mot"
   }
 }
