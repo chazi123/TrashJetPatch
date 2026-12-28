@@ -2,11 +2,11 @@
   "version": "2026.12.29.5",
   "notes": "热更新联网版：1) 内置 GitHub 更新源，启动自动检查更新，也可点「检查更新」手动升级；2) GitHub 下载失败会自动切换到 4275 网盘备用源；3) 更新按钮旁和更新弹窗加了小字提醒：GitHub 下载失败请切换到网盘资源；4) 其余功能与上一版一致。",
   "exe": {
-    "name": "TrashJet联机补丁工具.exe",
+    "name": "TrashJetPatchTool.exe",
     "size": 12279598,
     "sha256": "230a9af93a00e22611c89aac248ef38f63bd18e9c929b192c936e9083e96d031",
     "urls": [
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.5/TrashJet%E8%81%94%E6%9C%BA%E8%A1%A5%E4%B8%81%E5%B7%A5%E5%85%B7.exe",
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.5/TrashJetPatchTool.exe",
       "https://4275.com/vxrmb4"
     ],
     "page": "https://4275.com/vxrmb4"
