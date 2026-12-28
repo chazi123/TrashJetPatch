@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.29.8",
-  "notes": "座位与界面更新：1) 座位数严格等于乘客数：50 人双排 = 12 排满 2+2 + 最后 1 排 2 座 = 50 座；80 人三排 = 14 排 80 座（尾排 2 座），不再有空座；2) 界面重做为分类页签：① 联机补丁 ② 座位布局 ③ 单机存档 ④ 邀请链接 ⑤ 更新与关于，日志固定在底部，单排/双排/三排一键按钮不再被截断；3) 新增「单机存档」页：可一键备份/恢复游戏保存的数据（设置/按键/引导进度等），备份列表可管理。",
+  "version": "2026.12.29.9",
+  "notes": "性能与帧率更新：1) 新增「⑥ 性能与帧率」页：一键解锁 60/120/144/200 帧或无限制（同时关闭垂直同步），改的是游戏设置 TJSettings.ini；2) 新增低配优化画质预设：低配流畅 / 均衡 / 恢复默认画质，改前自动备份；3) 更新弹窗改为「立即更新 / 跳过」：发现新版本会提示「已有新版本，建议更新」，点跳过本次不更新；4) 修复设置读写，写回自动备份。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12294270,
-    "sha256": "9ec8f345c449c729c4cb40c36c4b2c1d75a62c63c65113cf1e908d021f0b182c",
+    "size": 12300186,
+    "sha256": "d1230b0d9b9848bf350700398ec2fa033bf641b9f5ddc71dd1cace004e2a792e",
     "urls": [
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.8/TrashJetPatchTool.exe",
-      "https://4275.com/sotbbs",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.8/TrashJetPatchTool.exe"
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.9/TrashJetPatchTool.exe",
+      "https://4275.com/xem3zn",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.9/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/sotbbs"
+    "page": "https://4275.com/xem3zn"
   }
 }
