@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.29.10",
-  "notes": "低配画质重调（流畅+清晰，不糊）：按引擎 BaseScalability 实测值重新设计 4 个画质预设：1) 低配流畅·清晰优先：关 Lumen 全局光照（最吃显卡），渲染比例 0.85，贴图保持全分辨率（MipBias 0），阴影/云/反射/后处理中低档，植物 0.40；2) 极低配·最省性能：其余全最低、渲染比例 0.67，贴图只降到中档（不再像游戏自带低预设那样把贴图缩成 1/65536 糊成马赛克）；3) 均衡·中配：Lumen 低档+阴影后处理高档，云保持低采样（避开高档 768 采样体积云），渲染比例 0.90；4) 恢复游戏默认（出厂默认）。预设同时写 TJSettings.ini 和 GameUserSettings.ini 的 sg.* 画质组，重启必生效；帧率解锁也会同步 FrameRateLimit/VSync。",
+  "version": "2026.12.29.11",
+  "notes": "热更新进度条：点「立即更新」后弹出带进度条的更新窗口，实时显示下载百分比和已下载/总大小（MB）；⑤ 更新与关于 页也常驻一个进度条；日志仍每 10% 打一行；下载失败会关闭进度窗口并提示打开网盘下载页；下载完成显示「校验通过，正在替换并重启工具」。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12303448,
-    "sha256": "56a2c68e75eb02e1eb2d81a67c621d77492257d6e583d67f397883794b8f604f",
+    "size": 12306856,
+    "sha256": "bc5793fc4d7f47aacfa2e2ff2287b2e425541dd93b3f03f6e36cebcac4774694",
     "urls": [
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.10/TrashJetPatchTool.exe",
-      "https://4275.com/34qr11",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.10/TrashJetPatchTool.exe"
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.11/TrashJetPatchTool.exe",
+      "https://4275.com/4juk12",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.11/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/34qr11"
+    "page": "https://4275.com/4juk12"
   }
 }
