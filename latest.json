@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.29.6",
-  "notes": "热更新联网版：1) 内置 GitHub 更新源，启动自动检查更新，也可点「检查更新」手动升级；2) GitHub 下载失败会自动切换到 4275 网盘备用源；3) 更新按钮旁和更新弹窗加了小字提醒：GitHub 下载失败请切换到网盘资源；4) 其余功能与上一版一致。",
+  "version": "2026.12.29.7",
+  "notes": "座位布局修复：1) 默认布局改为双排 2+2（80 人 = 20 排 80 座），不再默认三排；2) 新增「单排 1+1 / 双排 2+2 / 三排 3+3」一键切换按钮，点一下立刻按该布局重新打补丁；3) 手动选择不再被自动加宽（单排 1+1 @ 80 人 = 40 排 80 座），选什么就是什么；4) 联机时座位布局由房主决定并同步全房，客户端 remap 范围改为固定 96 座，客人用不同布局也能正常显示房主座位。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12283772,
-    "sha256": "a87bf6be5763ca1ca781a5e61bf786043b8d5fddf231c3ee9806e02a5c2cd5cf",
+    "size": 12281849,
+    "sha256": "74994403a8502f42b42d2b5068000c36215d9e7db5f27517e4a943120eff90ca",
     "urls": [
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.6/TrashJetPatchTool.exe",
-      "https://4275.com/2u2mot",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.6/TrashJetPatchTool.exe"
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.7/TrashJetPatchTool.exe",
+      "https://4275.com/2am3tv",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.7/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/2u2mot"
+    "page": "https://4275.com/2am3tv"
   }
 }
