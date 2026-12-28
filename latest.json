@@ -1,15 +1,15 @@
 {
   "version": "2026.12.29.15",
-  "notes": "1) 修复在线更新后弹出「Failed to remove temporary directory: ..._MEIxxxx」Warning：旧进程拉起新 exe 时清掉了 PyInstaller 的 _PYI_* / TCL_LIBRARY 环境变量，新进程用自己的临时目录，旧目录正常删除。2) 修复下载卡在「正在连接下载源…」：每个下载源 15 秒超时，失败自动换下一个源，进度窗会显示「尝试下载源 x/y」「下载源 x/y 失败，换下一个源…」；更新清单下载源顺序改为 4275 网盘优先 → gh-proxy → GitHub。3) DLSS5：自动补装 DLSS 超分辨率运行时 nvngx_dlss.dll（Feeder 在无原生 DLSS 的游戏里需要它，否则 dlss5-feed.log 停在 SuperSampling.Available=0 / DLSS is not available，没效果；「关闭 DLSS5」会一起移除）。4) ⑦ DLSS5 画质 页新增说明：首次进游戏 ReShade 会在左上角显示「编译中（剩余 N 个效果）」，DLSS5_Feed.fx 首次编译约 3 分钟、游戏像卡住属正常，只编译一次，之后走缓存；并写了进游戏后怎么看有没有生效（dlss5-feed.log 的 feature ready … DLAA / frame N delivered）。",
+  "notes": "1) 修复在线更新后弹出「Failed to remove temporary directory: ..._MEIxxxx」Warning：旧进程拉起新 exe 时清掉了 PyInstaller 的 _PYI_* / TCL_LIBRARY 环境变量，新进程用自己的临时目录，旧目录正常删除。2) 修复下载卡在「正在连接下载源…」：每个下载源 15 秒超时，失败自动换下一个源，进度窗显示「尝试下载源 x/y」「下载源 x/y 失败，换下一个源…」；下载源顺序改为 4275 网盘优先 → gh-proxy → GitHub。3) 检查更新改为并发查询全部清单源、取版本号最高的清单，避免某个镜像缓存旧版本导致收不到更新。4) DLSS5：自动补装 DLSS 超分辨率运行时 nvngx_dlss.dll（Feeder 在无原生 DLSS 的游戏里需要它，否则 dlss5-feed.log 停在 SuperSampling.Available=0 / DLSS is not available，没效果；「关闭 DLSS5」会一起移除）。5) ⑦ DLSS5 画质 页新增说明：首次进游戏 ReShade 会在左上角显示「编译中（剩余 N 个效果）」，DLSS5_Feed.fx 首次编译约 3 分钟、游戏像卡住属正常，只编译一次，之后走缓存；并写了怎么看有没有生效（dlss5-feed.log 的 feature ready … DLAA / frame N delivered）。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12333435,
-    "sha256": "7cdab17b17ea4dc094c1dd381e10adebb40fa05079b9f6eb4b1addfb487238aa",
+    "size": 12799698,
+    "sha256": "c3c520dd8b28bd0436fc23b0a8fab14ac55fbddbf87a93d8fea4443eec199b12",
     "urls": [
-      "https://4275.com/kddc44",
+      "https://4275.com/an4kiq",
       "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.15/TrashJetPatchTool.exe",
       "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.15/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/kddc44"
+    "page": "https://4275.com/an4kiq"
   }
 }
