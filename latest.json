@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.29.11",
-  "notes": "热更新进度条：点「立即更新」后弹出带进度条的更新窗口，实时显示下载百分比和已下载/总大小（MB）；⑤ 更新与关于 页也常驻一个进度条；日志仍每 10% 打一行；下载失败会关闭进度窗口并提示打开网盘下载页；下载完成显示「校验通过，正在替换并重启工具」。",
+  "version": "2026.12.29.12",
+  "notes": "1) 机身血量 300：原版机身 100 点血，现在所有机身伤害 x1/3（birds/坠机/水上迫降/火灾/破洞 等 20 处伤害全走同一函数），等效 300 血；HUD 仍按百分比显示（满血=300）。① 联机补丁页新增「机身血量 300」勾选框（默认勾选）。2) 热更新进度条：点「立即更新」后弹出带进度条的下载窗口，实时显示百分比和已下载/总 MB；⑤ 更新与关于 页也常驻进度条；下载失败关闭进度窗并提示打开网盘下载页。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12306856,
-    "sha256": "bc5793fc4d7f47aacfa2e2ff2287b2e425541dd93b3f03f6e36cebcac4774694",
+    "size": 12308264,
+    "sha256": "cf5e617422af6c0eac1b0c73ce4b3a9b726c8dd31a00da128e710d0f6d03d82f",
     "urls": [
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.11/TrashJetPatchTool.exe",
-      "https://4275.com/4juk12",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.11/TrashJetPatchTool.exe"
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.12/TrashJetPatchTool.exe",
+      "https://4275.com/zlroyl",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.12/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/4juk12"
+    "page": "https://4275.com/zlroyl"
   }
 }
