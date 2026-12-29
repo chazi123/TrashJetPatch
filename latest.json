@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.29.15",
-  "notes": "1) 修复在线更新后弹出「Failed to remove temporary directory: ..._MEIxxxx」Warning：旧进程拉起新 exe 时清掉了 PyInstaller 的 _PYI_* / TCL_LIBRARY 环境变量，新进程用自己的临时目录，旧目录正常删除。2) 修复下载卡在「正在连接下载源…」：每个下载源 15 秒超时，失败自动换下一个源，进度窗显示「尝试下载源 x/y」「下载源 x/y 失败，换下一个源…」；下载源顺序改为 4275 网盘优先 → gh-proxy → GitHub。3) 检查更新改为并发查询全部清单源、取版本号最高的清单，避免某个镜像缓存旧版本导致收不到更新。4) DLSS5：自动补装 DLSS 超分辨率运行时 nvngx_dlss.dll（Feeder 在无原生 DLSS 的游戏里需要它，否则 dlss5-feed.log 停在 SuperSampling.Available=0 / DLSS is not available，没效果；「关闭 DLSS5」会一起移除）。5) ⑦ DLSS5 画质 页新增说明：首次进游戏 ReShade 会在左上角显示「编译中（剩余 N 个效果）」，DLSS5_Feed.fx 首次编译约 3 分钟、游戏像卡住属正常，只编译一次，之后走缓存；并写了怎么看有没有生效（dlss5-feed.log 的 feature ready … DLAA / frame N delivered）。",
+  "version": "2026.12.29.16",
+  "notes": "1) 新增「丢出舱外算丢失」：原版会把空中丢出机舱 / 落在机场被甩下的物品（灭火器、破冰锤、胶带、扩音器、拖把、扫把、枕头、爆能枪、吹风机、飞镖枪、补门贴等装备位物品）自动瞬移回机舱原位槽；勾选后（默认勾选）丢出去就留在外面算丢失，不会再刷回机舱。2) ① 联机补丁 页新增「丢出舱外算丢失」勾选框（默认勾选）；CLI 加 --no-lost-throw 可关。3) 其它默认参数不变（50 人 / 80 乘客 / 2+2 双排 / 机身血量 300）。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12799698,
-    "sha256": "c3c520dd8b28bd0436fc23b0a8fab14ac55fbddbf87a93d8fea4443eec199b12",
+    "size": 12801893,
+    "sha256": "f7750601cd7c8842552ba9f7ca5021b9c9e5b9c859a7d48af119ddbd2d999613",
     "urls": [
-      "https://4275.com/an4kiq",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.15/TrashJetPatchTool.exe",
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.15/TrashJetPatchTool.exe"
+      "https://4275.com/5fpw4b",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.16/TrashJetPatchTool.exe",
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.16/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/an4kiq"
+    "page": "https://4275.com/5fpw4b"
   }
 }
