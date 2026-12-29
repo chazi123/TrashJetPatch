@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.29.16",
-  "notes": "1) 新增「丢出舱外算丢失」：原版会把空中丢出机舱 / 落在机场被甩下的物品（灭火器、破冰锤、胶带、扩音器、拖把、扫把、枕头、爆能枪、吹风机、飞镖枪、补门贴等装备位物品）自动瞬移回机舱原位槽；勾选后（默认勾选）丢出去就留在外面算丢失，不会再刷回机舱。2) ① 联机补丁 页新增「丢出舱外算丢失」勾选框（默认勾选）；CLI 加 --no-lost-throw 可关。3) 其它默认参数不变（50 人 / 80 乘客 / 2+2 双排 / 机身血量 300）。",
+  "version": "2026.12.29.18",
+  "notes": "联机诊断版：开局时不再重复设置房间权限，修正长房名和高缩放更新弹窗。\n请房主和加入者各自更新工具，重新打补丁并重启游戏。\n若开始后退回菜单：联机时保持工具开启，双方在底部选「开始后退菜单」和身份，点「导出日志」发送同一局的 TXT。群友掉线原因仍待日志核对。\n本次热更新只更新联机补丁工具，控制台 v3.13 在完整包内。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12801893,
-    "sha256": "f7750601cd7c8842552ba9f7ca5021b9c9e5b9c859a7d48af119ddbd2d999613",
+    "size": 12916713,
+    "sha256": "3f13c533569b0ec4f425dca4d6fb9a1b7c80309d03598a71ce3756f79b360a44",
     "urls": [
-      "https://4275.com/5fpw4b",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.16/TrashJetPatchTool.exe",
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.16/TrashJetPatchTool.exe"
+      "https://4275.com/swyoba",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.18/TrashJetPatchTool.exe",
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.18/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/5fpw4b"
+    "page": "https://4275.com/swyoba"
   }
 }
