@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.29.18",
-  "notes": "联机诊断版：开局时不再重复设置房间权限，修正长房名和高缩放更新弹窗。\n请房主和加入者各自更新工具，重新打补丁并重启游戏。\n若开始后退回菜单：联机时保持工具开启，双方在底部选「开始后退菜单」和身份，点「导出日志」发送同一局的 TXT。群友掉线原因仍待日志核对。\n本次热更新只更新联机补丁工具，控制台 v3.13 在完整包内。",
+  "version": "2026.12.30.1",
+  "notes": "新增：厕所驾驶位独立开关（取消勾选=原版马桶，仍保留驾驶室门）、无限灭火器耐久开关；默认改为左右 2+2 双排座位 + 乘客 50 人；勾选框改为 ✓ 样式、左侧竖排菜单。\n修复：乘客一多登机后部分自动消失（候机队列槽位恢复原版 12 个，乘客不再出生到地板外坠落被销毁）。\n请重新打补丁并重启游戏生效。\n本次热更新只更新联机补丁工具，控制台 v3.13 在完整包内。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12916713,
-    "sha256": "3f13c533569b0ec4f425dca4d6fb9a1b7c80309d03598a71ce3756f79b360a44",
+    "size": 12920494,
+    "sha256": "47eb8580678afc4c3244a3414fdd39de81d85369fc598c3d9b55979816522690",
     "urls": [
-      "https://4275.com/swyoba",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.18/TrashJetPatchTool.exe",
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.29.18/TrashJetPatchTool.exe"
+      "https://4275.com/sxy1bz",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.30.1/TrashJetPatchTool.exe",
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.30.1/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/swyoba"
+    "page": "https://4275.com/sxy1bz"
   }
 }
