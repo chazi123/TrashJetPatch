@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.30.2",
-  "notes": "修复：重做「丢出舱外算丢失」。飞行中丢出机舱的工具当场消失，落地后机舱工具架自动补齐（工具都回来）；补门贴不再消失，自动回到 13 号槽；只有贩卖机买的东西丢出去不补，要重新买。\n请重新打补丁并重启游戏生效。\n本次热更新只更新联机补丁工具，控制台 v3.13 在完整包内。",
+  "version": "2026.12.30.3",
+  "notes": "修复：补门贴（挡板）永不丢失——用完补门或丢出舱外都会自动补回货架 13 号槽，不再用一次就没了。\n新增「⑦ 茶子特殊模式」（默认关闭，⑦ 页勾选后重新打补丁+重启生效）：机舱只留最前面一排左右各 1 座，其余乘客座位全部搬到左右机翼（每侧 6 排 x 4 列，最多 50 人），机顶天线正前方新增 2 个驾驶位；NPC 乘客也能坐机翼座位。\n移除「⑦ DLSS5 画质」页。\n请重新打补丁并重启游戏生效。\n本次热更新只更新联机补丁工具，控制台 v3.13 在完整包内。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12921775,
-    "sha256": "e944ab6109013827bb2aaa05ac4637ad8a2841c908e46fbe14a2adaa6e2557bc",
+    "size": 12905350,
+    "sha256": "affb3473bd511e35912bd9dea6b8242993b2b842d80082baab85a460ab861c64",
     "urls": [
-      "https://4275.com/zsc3x0",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.30.2/TrashJetPatchTool.exe",
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.30.2/TrashJetPatchTool.exe"
+      "https://4275.com/1vytua",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.30.3/TrashJetPatchTool.exe",
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.30.3/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/zsc3x0"
+    "page": "https://4275.com/1vytua"
   }
 }
