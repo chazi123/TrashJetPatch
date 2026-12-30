@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.31.6",
-  "notes": "麦克风图标现在跟着音量变亮度：说话越响，图标越亮（8 级亮度，从灰色到亮青色，音量下降会平滑回落）。\n修复：v2026.12.31.5 的图标显示成白底黑线（GDI 选画刷的参数放错寄存器，SelectObject 一直失败用了系统默认白刷黑笔），现已修正，颜色/亮度正常显示。\n本版包含 v2026.12.31.5 全部内容：游戏内左下角麦克风指示（打补丁即注入游戏本体，①页可关）、更新后首次打开弹窗提示、强制退出卡死修复、性能第二轮（⑧ 性能优化页 8 开关 + GPU 渲染优化）、管理机组名单翻页。\n请重新点「打补丁」并重启游戏生效（联机双方都要打）。",
+  "version": "2026.12.31.7",
+  "notes": "界面重写：Apple 简洁风主界面，全部勾选框换成滑动开关（抗锯齿、带滑动动画），按钮按下有回弹动画；每页文案精简。\n新：教程扩成 11 步，每步自动切到对应页面并高亮圈出要点的按钮，照着点就行。\n新：游戏内更新提示——打完补丁进游戏，作者发布新版本后游戏里会弹出「发现新版本 vX」，可点「立即更新」或「稍后」（稍后本次不弹，下次开游戏还会提示）。\n更新弹窗重做：白底卡片，只留版本号和更新说明。\n请重新点「打补丁」并重启游戏生效（联机双方都要打）。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12937130,
-    "sha256": "cf84ae5ea43b7ec6c178ae945d8803fff290fec8bc0506ce380c51fbd825fb53",
+    "size": 12961452,
+    "sha256": "7cc3add2f13f34ffe5bc1dd5dca1e4a6ae392295a56cafc40faa017fbc3347f3",
     "urls": [
-      "https://4275.com/st34en",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.6/TrashJetPatchTool.exe",
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.6/TrashJetPatchTool.exe"
+      "https://4275.com/b5orxi",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.7/TrashJetPatchTool.exe",
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.7/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/st34en"
+    "page": "https://4275.com/b5orxi"
   }
 }
