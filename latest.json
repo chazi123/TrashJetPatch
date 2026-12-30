@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.31.3",
-  "notes": "更新后第一次打开会弹窗提示「已更新到最新版本，请点击打补丁确保新版本生效」。\n修复：强制退出游戏卡住无响应（乘客父类 Tick 补丁 GetWorld() 未判空）。\n性能第二轮（⑧ 性能优化页，8 个开关默认全开）：已入座乘客状态机/坐姿/道具 10Hz，气泡/高亮/3D提示/表情 10Hz，乘客无动态阴影，动画仅渲染中更新+URO；另有「GPU 渲染优化」按钮（写 Engine.ini，默认关、可一键还原、重启游戏生效，画面观感会降）。\n管理机组面板人多不再挤出屏幕：固定 9 行，PageUp/PageDown/↑↓ 或鼠标滚轮翻页（①页可关）。\n控制台 v3.15（完整包内）：左下角麦克风说话高亮指示（修掉黑方块）、修复「乘客一键入座」。\n保留 v2026.12.30.4 全部内容。请重新点「打补丁」并重启游戏生效（联机双方都要打）。本次热更新只更新联机补丁工具，控制台 v3.15 在完整包内。",
+  "version": "2026.12.31.4",
+  "notes": "麦克风说话指示现在直接注入游戏本体：打完补丁进游戏，左下角就有麦克风图标——说话亮青色，静音灰色，没麦克风暗灰色；不用开控制台，别人也不用装任何东西。① 联机补丁页可关（默认开）。\n更新后第一次打开本工具会弹窗提示「已更新到最新版本，请点击打补丁确保新版本生效」。\n修复：强制退出游戏卡住无响应（乘客父类 Tick 补丁 GetWorld() 未判空）。\n性能第二轮（⑧ 性能优化页，8 个开关默认全开）：已入座乘客状态机/坐姿/道具 10Hz，气泡/高亮/3D提示/表情 10Hz，乘客无动态阴影，动画仅渲染中更新+URO；另有「GPU 渲染优化」按钮（写 Engine.ini，默认关、可一键还原、重启游戏生效，画面观感会降）。\n管理机组面板人多不再挤出屏幕：固定 9 行，PageUp/PageDown/↑↓ 或鼠标滚轮翻页（①页可关）。\n保留 v2026.12.30.4 全部内容。请重新点「打补丁」并重启游戏生效（联机双方都要打）。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12932902,
-    "sha256": "a4af09175aec357be0bd9afa4a774e1a8620243cf1547dcf98a25cf68f9e8409",
+    "size": 12936129,
+    "sha256": "4091845fdc483130024c0c0b9cdd8be6d780abd4cef636e4b317b9959eecbf4d",
     "urls": [
-      "https://4275.com/34ydkc",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.3/TrashJetPatchTool.exe",
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.3/TrashJetPatchTool.exe"
+      "https://4275.com/j1qmsy",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.4/TrashJetPatchTool.exe",
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.4/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/34ydkc"
+    "page": "https://4275.com/j1qmsy"
   }
 }
