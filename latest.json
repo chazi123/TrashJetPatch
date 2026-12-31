@@ -1,15 +1,16 @@
 {
-  "version": "2026.12.31.10",
-  "notes": "建议所有人更新到最新版本 v2026.12.31.10。\n修复「别人搜不到房间」：主菜单 HOST A FLIGHT 现在也开公开房（以前只有 HOST A PUBLIC FLIGHT 才公开），多人开 50 人房不再只显示 1 个。\n驾驶舱 737 播报：只在驾驶位能听到（离开驾驶位自动静音）；警报/滴滴声音量降到 40%、间隔拉长；修复没火却播「客舱起火」的误报；发动机失效播报只在空中。\n请重新点「打补丁」或「一键修复：别人搜不到房间」并重启游戏生效（联机双方都要打）。",
+  "version": "2026.12.31.11",
+  "force": true,
+  "notes": "【必须更新】本版本为强制更新，不能跳过：游戏已更新到新构建，旧版补丁无法再给游戏打补丁，必须更新到本版才能继续使用。\n适配 2026-12-31 游戏更新：全部功能已迁移到新构建——50 人联机、座位布局、乘客 80、厕所驾驶位、茶子特殊模式、性能优化、名单翻页、丢出舱外算丢失、补门贴、无限灭火器/救援绳、公开房与「HOST A FLIGHT 也公开」、邀请链接、驾驶舱 737 播报（仅驾驶位可听）、坐驾驶位自动显示仪表、随处机舱广播、5 槽位存档、暂停菜单脱离卡点、水印与加密节。\n更新后请重新点「▶ 打补丁」并重启游戏（联机双方都要打）。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 17844880,
-    "sha256": "09b501ca5c6425f2d03e7524da5fd215b45e3dac5eef857eca8c1999d92b156b",
+    "size": 17848487,
+    "sha256": "f83bd7f3f5ebd5017235cc6a99166d082f5f965a7409f0ba1d468f0b3d2fc46c",
     "urls": [
-      "https://4275.com/fsfwyc",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.10/TrashJetPatchTool.exe",
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.10/TrashJetPatchTool.exe"
+      "https://4275.com/2kw2vr",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.11/TrashJetPatchTool.exe",
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.11/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/fsfwyc"
+    "page": "https://4275.com/2kw2vr"
   }
 }
