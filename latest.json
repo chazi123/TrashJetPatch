@@ -1,15 +1,15 @@
 {
-  "version": "2027.01.01.1",
-  "notes": "修复「开房后有人加入时游戏闪退」：2026-12-31 游戏更新后的新构建新增了一个机组放置调用点，补丁漏改了这个点（对象寄存器 r8 没赋值），有人加入/机组落座时触发访问冲突闪退；现已补齐并加签名校验。\n「导出日志」大幅增强：工具版本与 sha256、当前界面全部开关参数、游戏 exe 大小/sha256/PE 头/补丁状态/原版备份/版本号输入校验、最近 7 天崩溃记录（类型、运行秒数、错误信息、调用栈前 12 帧、dump 大小），反馈 bug 更容易定位。\n请重新点「▶ 打补丁」并重启游戏生效（联机双方都要打）。",
+  "version": "2027.01.01.2",
+  "notes": "修复新手教程在不同分辨率/缩放下被灰色遮罩盖住、点不了的问题：\n1) 遮罩窗口补上点击穿透（WS_EX_TRANSPARENT 在窗口映射后被 Tk 覆盖掉，现每次脉冲重设）；\n2) 高亮洞口改为只框控件在可视区内的部分，并在切换步骤时自动把页面滚动到目标按钮可见（高 DPI / 小窗口不再错位或消失）；\n3) 遮罩固定压在教程窗口下面，切换步骤瞬间也不会挡住「下一步」。\n保留 v2027.01.01.1 全部内容（修复开房后有人加入闪退、日志导出增强）。请重新点「▶ 打补丁」并重启游戏生效（联机双方都要打）。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 17854198,
-    "sha256": "412fecb1b12844905b02a3593fc2552c7c42fb362b545ef4da541b6d2842fe7c",
+    "size": 17861506,
+    "sha256": "3c230da82554d5fd6f61f1d239680fa3fbf427f939affafa799fa9c223016cca",
     "urls": [
-      "https://4275.com/k5lrpx",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2027.01.01.1/TrashJetPatchTool.exe",
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2027.01.01.1/TrashJetPatchTool.exe"
+      "https://4275.com/hmtlmf",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2027.01.01.2/TrashJetPatchTool.exe",
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2027.01.01.2/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/k5lrpx"
+    "page": "https://4275.com/hmtlmf"
   }
 }
