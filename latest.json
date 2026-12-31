@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.31.12",
-  "notes": "修复「打补丁后游戏版本号降级」：游戏版本号是用 PE 头的 SizeOfImage 参与哈希算出来的（官方原版 = v1.0.0-69052845），补丁加 .tjsec 节后变成 v1.0.0-62836518，导致和没打补丁的玩家版本不一致、互相进不了房间。现在补丁改为哈希读 CheckSum 字段并写入原版 SizeOfImage，打补丁后版本号保持官方的 v1.0.0-69052845，和没打补丁的玩家一致、互相能进房。\n同时放行两处「版本不符」校验：查找航班列表不再把别的版本标成不符、点加入时不再弹 Different game versions，不同版本也能进同一个房间。\n请重新点「▶ 打补丁」并重启游戏生效（联机双方都要打）。",
+  "version": "2027.01.01.1",
+  "notes": "修复「开房后有人加入时游戏闪退」：2026-12-31 游戏更新后的新构建新增了一个机组放置调用点，补丁漏改了这个点（对象寄存器 r8 没赋值），有人加入/机组落座时触发访问冲突闪退；现已补齐并加签名校验。\n「导出日志」大幅增强：工具版本与 sha256、当前界面全部开关参数、游戏 exe 大小/sha256/PE 头/补丁状态/原版备份/版本号输入校验、最近 7 天崩溃记录（类型、运行秒数、错误信息、调用栈前 12 帧、dump 大小），反馈 bug 更容易定位。\n请重新点「▶ 打补丁」并重启游戏生效（联机双方都要打）。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 17849724,
-    "sha256": "374d320e77a65d7b8c1b62e3a9eca21069ce04d663450ceb1373bb213e7d3ad0",
+    "size": 17854198,
+    "sha256": "412fecb1b12844905b02a3593fc2552c7c42fb362b545ef4da541b6d2842fe7c",
     "urls": [
-      "https://4275.com/r5dxxw",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.12/TrashJetPatchTool.exe",
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.12/TrashJetPatchTool.exe"
+      "https://4275.com/k5lrpx",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2027.01.01.1/TrashJetPatchTool.exe",
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2027.01.01.1/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/r5dxxw"
+    "page": "https://4275.com/k5lrpx"
   }
 }
