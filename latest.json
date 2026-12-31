@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.31.7",
-  "notes": "界面重写：Apple 简洁风主界面，全部勾选框换成滑动开关（抗锯齿、带滑动动画），按钮按下有回弹动画；每页文案精简。\n新：教程扩成 11 步，每步自动切到对应页面并高亮圈出要点的按钮，照着点就行。\n新：游戏内更新提示——打完补丁进游戏，作者发布新版本后游戏里会弹出「发现新版本 vX」，可点「立即更新」或「稍后」（稍后本次不弹，下次开游戏还会提示）。\n更新弹窗重做：白底卡片，只留版本号和更新说明。\n请重新点「打补丁」并重启游戏生效（联机双方都要打）。",
+  "version": "2026.12.31.9",
+  "notes": "驾驶舱 737 播报升级：多声道同时播放（警报/高度报点/语音互不打断，迫降时不再卡顿）；新增俯冲警告 SINK RATE / PULL UP（地形警告、低空大下降率）；保留 100/90/…/10 米高度报点、失速、火警、起落架号角、自动驾驶、安全带等。\n坐上驾驶位自动显示左下仪表条 + 顶部导航条，不再弹出右侧「控制」教程卡片。\n新增「随处机舱广播」：按住 B 在任何位置都能广播，不必坐驾驶位。\n删除游戏内麦克风图标（① 页不再有麦克风开关）。\n存档页改为 5 个存档槽位（保存存档 / 写入存档）。\n请重新点「打补丁」并重启游戏生效（联机双方都要打）。",
   "exe": {
     "name": "TrashJetPatchTool.exe",
-    "size": 12961452,
-    "sha256": "7cc3add2f13f34ffe5bc1dd5dca1e4a6ae392295a56cafc40faa017fbc3347f3",
+    "size": 17865821,
+    "sha256": "f2642606d46276b860569dc432170c491d19642db87e750166e12b6726d221fc",
     "urls": [
-      "https://4275.com/b5orxi",
-      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.7/TrashJetPatchTool.exe",
-      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.7/TrashJetPatchTool.exe"
+      "https://4275.com/usqacy",
+      "https://gh-proxy.com/https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.9/TrashJetPatchTool.exe",
+      "https://github.com/chazi123/TrashJetPatch/releases/download/v2026.12.31.9/TrashJetPatchTool.exe"
     ],
-    "page": "https://4275.com/b5orxi"
+    "page": "https://4275.com/usqacy"
   }
 }
